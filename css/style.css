@@ -1,9 +1,10 @@
 body {
-    background-color: #f9fafb;
+    color: white;
+    color-scheme: dark;
 }
 
 main-color {
-    color: #ff78fd;
+    color: #ffa8fe;
 }
 
 secondary-color {
@@ -12,4 +13,8 @@ secondary-color {
 
 triary-color {
     color: #66ebbd;
+}
+
+dark-primary-violet {
+    color: #080B1A;
 }

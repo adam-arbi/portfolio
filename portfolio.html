@@ -6,14 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
-
     <title>Portfolio</title>
 </head>
 
-<body>
+<body class="min-h-screen bg-linear-to-bl from-[#19191d] via-[#121218] to-[#1A1A22]">
 
-
-    <header class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-black">
+    <header class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray bg-[#252525]">
 
         <p class="text-xl font-bold">Adam Arbi</p>
 
@@ -24,41 +22,58 @@
 
         <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:mx-auto md:w-auto">
             <ul class="flex flex-col md:flex-row md:gap-2">
-                <li><a href="index.html" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Home</a>
+
+                <li>
+                    <a href="index.html"
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">
+                        Home
+                    </a>
                 </li>
 
-                <li><a href="portfolio.html" aria-current="page"
-                        class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 font-semibold">Portfolio</a></li>
+                <li>
+                    <a href="portfolio.html" aria-current="page"
+                        class="block px-3 py-2 rounded-lg border border-transparent text-[#faaff5] font-semibold hover:border-[#faaff5]">
+                        Portfolio
+                    </a>
+                </li>
 
-                <li><a href="project.html"
-                        class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project</a></li>
+                <li>
+                    <a href="project.html"
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">
+                        Projects
+                    </a>
+                </li>
 
-                <li><a href="contact.html"
-                        class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Contact</a></li>
+                <li>
+                    <a href="contact.html"
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">
+                        Contact
+                    </a>
+                </li>
+
             </ul>
         </nav>
     </header>
 
-
     <div class="grid grid-cols-1 sm:grid-cols-4">
+
         <main class="col-span-3">
 
-            <section class="border-b border-r border-black">
+            <section class="border-b border-r border-gray">
 
-
-
-                <h1 class="p-10 font-bold text-2xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique
-                    aspernatur voluptatum reiciendis?</h1>
-
+                <h1 class="p-10 font-bold text-2xl">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique
+                    aspernatur voluptatum reiciendis?
+                </h1>
 
             </section>
 
-
-
-
             <div class="sm:grid grid-cols-2">
-                <section class="border-b border-r border-black">
+
+                <section class="border-b border-r border-gray">
+
                     <figure class="px-3 pt-3">
+
                         <img src="./images/Media/image2.png" alt="Profile picture"
                             class="object-cover mx-auto mt-1 rounded-lg">
 
@@ -68,25 +83,29 @@
                             Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                             Officiis, qui!
                         </figcaption>
+
                     </figure>
 
-
-                    <ul class="ml-3 flex flex-wrap gap-3 text-blue-700">
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
+                    <ul class="ml-3 flex flex-wrap gap-3">
+                        <li class="bg-orange-200 text-orange-400 px-2 py-1 rounded-sm">Tag-1</li>
+                        <li class="bg-blue-100 text-blue-400 px-2 py-1 rounded-sm">Tag-2</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
                     </ul>
 
-                    <button class="m-3 px-4 py-2 rounded-md border border-black text-black hover:bg-gray-100">
-                        button
-                    </button>
-
+                    <div class="w-full flex">
+                        <a href="project-1.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                            Lees meer
+                        </a>
+                    </div>
 
                 </section>
 
-                <section class="border-b border-r border-black">
+                <section class="border-b border-r border-gray">
+
                     <figure class="px-3 pt-3">
+
                         <img src="./images/Media/image2.png" alt="Profile picture"
                             class="object-cover mx-auto mt-1 rounded-lg">
 
@@ -96,23 +115,29 @@
                             Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                             Officiis, qui!
                         </figcaption>
+
                     </figure>
 
-
-                    <ul class="ml-3 flex flex-wrap gap-3 text-blue-700">
+                    <ul class="ml-3 flex flex-wrap gap-3">
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
                     </ul>
 
-                    <button class="m-3 px-4 py-2 rounded-md border border-black text-black hover:bg-gray-100">
-                        button
-                    </button>
+                    <div class="w-full flex">
+                        <a href="project-2.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                            Lees meer
+                        </a>
+                    </div>
 
                 </section>
-                <section class="border-b border-r border-black">
+
+                <section class="border-b border-r border-gray">
+
                     <figure class="px-3 pt-3">
+
                         <img src="./images/Media/image2.png" alt="Profile picture"
                             class="object-cover mx-auto mt-1 rounded-lg">
 
@@ -122,25 +147,29 @@
                             Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                             Officiis, qui!
                         </figcaption>
+
                     </figure>
 
-
-
-                    <ul class="ml-3 flex flex-wrap gap-3 text-blue-700">
+                    <ul class="ml-3 flex flex-wrap gap-3">
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
                     </ul>
 
-                    <button class="m-3 px-4 py-2 rounded-md border border-black text-black hover:bg-gray-100">
-                        button
-                    </button>
+                    <div class="w-full flex">
+                        <a href="project-3.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                            Lees meer
+                        </a>
+                    </div>
 
                 </section>
 
-                <section class="border-b border-r border-black">
+                <section class="border-b border-r border-gray">
+
                     <figure class="px-3 pt-3">
+
                         <img src="./images/Media/image2.png" alt="Profile picture"
                             class="object-cover mx-auto mt-1 rounded-lg">
 
@@ -150,25 +179,29 @@
                             Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                             Officiis, qui!
                         </figcaption>
+
                     </figure>
 
-
-
-                    <ul class="ml-3 flex flex-wrap gap-3 text-blue-700">
+                    <ul class="ml-3 flex flex-wrap gap-3">
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
                     </ul>
 
-                    <button class="m-3 px-4 py-2 rounded-md border border-black text-black hover:bg-gray-100">
-                        button
-                    </button>
+                    <div class="w-full flex">
+                        <a href="project-4.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                            Lees meer
+                        </a>
+                    </div>
 
                 </section>
 
-                <section class="border-b border-r border-black md:border-b-0">
+                <section class="border-b border-r border-gray md:border-b-0">
+
                     <figure class="px-3 pt-3">
+
                         <img src="./images/Media/image2.png" alt="Profile picture"
                             class="object-cover mx-auto mt-1 rounded-lg">
 
@@ -178,25 +211,29 @@
                             Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                             Officiis, qui!
                         </figcaption>
+
                     </figure>
 
-
-
-                    <ul class="ml-3 flex flex-wrap gap-3 text-blue-700">
+                    <ul class="ml-3 flex flex-wrap gap-3">
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
                     </ul>
 
-                    <button class="m-3 px-4 py-2 rounded-md border border-black text-black hover:bg-gray-100">
-                        button
-                    </button>
+                    <div class="w-full flex">
+                        <a href="project-5.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                            Lees meer
+                        </a>
+                    </div>
 
                 </section>
 
-                <section class="border-r border-black">
+                <section class="border-r border-gray">
+
                     <figure class="px-3 pt-3">
+
                         <img src="./images/Media/image2.png" alt="Profile picture"
                             class="object-cover mx-auto mt-1 rounded-lg">
 
@@ -206,77 +243,89 @@
                             Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                             Officiis, qui!
                         </figcaption>
+
                     </figure>
 
-
-
-                    <ul class="ml-3 flex flex-wrap gap-3 text-blue-700">
+                    <ul class="ml-3 flex flex-wrap gap-3">
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
                         <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
                     </ul>
 
-                    <button class="m-3 px-4 py-2 rounded-md border border-black text-black hover:bg-gray-100">
-                        button
-                    </button>
+                    <div class="w-full flex">
+                        <a href="project-6.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                            Lees meer
+                        </a>
+                    </div>
 
                 </section>
 
             </div>
 
-
-
-
-
         </main>
 
         <aside class="col-span-1">
+
             <section class="border-t sm:border-0">
 
                 <div class="m-5 grid grid-cols-2">
-                    <div class="py-7 border col-span-1 text-center font-bold text-5xl border-r-0 ">
+
+                    <div class="py-7 border border-gray col-span-1 text-center font-bold text-5xl border-r-0">
                         01
                     </div>
 
-                    <div class="py-7 border col-span-1 text-center font-bold text-5xl">
+                    <div class="py-7 border border-gray col-span-1 text-center font-bold text-5xl">
                         06
                     </div>
+
                 </div>
 
-                <nav class="m-5 border-t border-b border-black bg-white">
-                    <ul class="divide-y divide-black">
+                <nav class="m-5 border-t border-b border-gray">
+                    <ul class="divide-y divide-gray">
+
                         <li class="p-3 flex items-center justify-between">
                             <span>#1</span>
-                            <a href="#" class="mx-auto text-black ">project 1</a>
+                            <a href="project-1.html" class="mx-auto hover:text-[#b1fbf7]">Project 1</a>
                         </li>
+
                         <li class="p-3 flex items-center justify-between">
                             <span>#2</span>
-                            <a href="#" class="mx-auto text-black ">project 2</a>
+                            <a href="project-2.html" class="mx-auto hover:text-[#b1fbf7]">Project 2</a>
                         </li>
+
                         <li class="p-3 flex items-center justify-between">
                             <span>#3</span>
-                            <a href="#" class="mx-auto text-black ">project 3</a>
+                            <a href="project-3.html" class="mx-auto hover:text-[#b1fbf7]">Project 3</a>
                         </li>
+
                         <li class="p-3 flex items-center justify-between">
                             <span>#4</span>
-                            <a href="#" class="mx-auto text-black ">project 4</a>
+                            <a href="project-4.html" class="mx-auto hover:text-[#b1fbf7]">Project 4</a>
                         </li>
+
                         <li class="p-3 flex items-center justify-between">
                             <span>#5</span>
-                            <a href="#" class="mx-auto text-black">project 5</a>
+                            <a href="project-5.html" class="mx-auto hover:text-[#b1fbf7]">Project 5</a>
                         </li>
+
+                        <li class="p-3 flex items-center justify-between">
+                            <span>#6</span>
+                            <a href="project-6.html" class="mx-auto hover:text-[#b1fbf7]">Project 6</a>
+                        </li>
+
                     </ul>
                 </nav>
 
-
             </section>
+
         </aside>
+
     </div>
 
-
-    <footer class=" mx-auto px-4 py-5 border-t border-black flex">
-        <p class="text-sm text-gray-600">&copy; 2026 Adam Arbi</p>
+    <footer class="mx-auto px-4 py-5 border-t border-gray flex">
+        <p class="text-sm text-gray-600">© 2026 Adam Arbi</p>
     </footer>
 
 </body>

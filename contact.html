@@ -7,108 +7,116 @@
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
 
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
     <title>Contact</title>
 </head>
 
-<body>
+<body class="min-h-screen bg-linear-to-bl from-[#19191d] via-[#121218] to-[#1A1A22] text-gray-200">
 
-
-    <header class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-black">
+    <header class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray bg-[#252525]">
 
         <p class="text-xl font-bold">Adam Arbi</p>
 
         <input type="checkbox" id="menu-knop" class="peer sr-only">
 
-        <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3
-        py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+        <label for="menu-knop"
+            class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
         <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:mx-auto md:w-auto">
             <ul class="flex flex-col md:flex-row md:gap-2">
-                <li><a href="index.html" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Home</a>
+                <li>
+                    <a href="index.html"
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">Home</a>
                 </li>
 
-                <li><a href="portfolio.html"
-                        class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Portfolio</a></li>
+                <li>
+                    <a href="portfolio.html"
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">Portfolio</a>
+                </li>
 
-                <li><a href="project.html"
-                        class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project</a></li>
+                <li>
+                    <a href="project.html"
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">Project</a>
+                </li>
 
-                <li><a href="contact.html" aria-current="page"
-                        class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 font-semibold">Contact</a></li>
+                <li>
+                    <a href="contact.html" aria-current="page"
+                        class="block px-3 py-2 rounded-lg border border-[#faaff5] text-[#faaff5] font-semibold">Contact</a>
+                </li>
             </ul>
         </nav>
     </header>
 
-
     <div class="sm:grid grid-cols-4">
         <main class="col-span-3">
 
-            <section class="border-b border-r border-black">
+            <section class="border-b border-r border-gray">
 
                 <h1 class="p-10 font-bold text-2xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique
                     aspernatur voluptatum reiciendis?</h1>
 
             </section>
 
-
-
-
-
-
-
-
-            <div class="hidden md:block border-r border-black p-5">
-
+            <div class="hidden md:block border-r border-gray p-5">
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3">
 
-
-                <section class="order-1 md:order-2 md:col-span-1 border-b md:border-b-0 border-r border-black">
+                <section class="order-1 md:order-2 md:col-span-1 border-b md:border-b-0 border-r border-gray">
                     <p class="p-5 pb-10">
                         Lorem ipsum, dolor sit amet consectetur adipisicing elit.
                         Repellat inventore nostrum voluptate esse eum exercitationem.
                     </p>
                 </section>
 
-                <section class="order-2 md:order-1 md:col-span-2 p-5 border-r border-black">
+                <section class="order-2 md:order-1 md:col-span-2 p-5 border-r border-gray">
                     <form name="contact" method="POST" data-netlify="true" class="space-y-4">
                         <div>
-                            <label for="naam" class="block font-medium">naam</label>
-                            <input type="text" id="naam" name="naam" autocomplete="name" required class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3
-                    py-2">
+                            <label for="naam" class="block font-medium">Naam</label>
+                            <input type="text" id="naam" name="naam" autocomplete="name" required
+                                class="mt-1 w-full rounded-lg border border-[#3b3b46] bg-[#252525] text-gray-200 px-3 py-2">
                         </div>
+
                         <div>
-                            <label for="mail" class="block font-medium">e-mail</label>
-                            <input type="email" id="mail" name="email" autocomplete="email" required class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3
-                    py-2">
+                            <label for="mail" class="block font-medium">E-mail</label>
+                            <input type="email" id="mail" name="email" autocomplete="email" required
+                                class="mt-1 w-full rounded-lg border border-[#3b3b46] bg-[#252525] text-gray-200 px-3 py-2">
                         </div>
+
                         <div>
-                            <label for="bericht" class="block font-medium">je bericht</label>
-                            <textarea id="bericht" name="bericht" rows="5" required class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3
-                    py-2"></textarea>
+                            <label for="bericht" class="block font-medium">Je bericht</label>
+                            <textarea id="bericht" name="bericht" rows="5" required
+                                class="mt-1 w-full rounded-lg border border-[#3b3b46] bg-[#252525] text-gray-200 px-3 py-2"></textarea>
                         </div>
-                        <button type="submit" class="rounded-lg bg-blue-700 px-5 py-2 font-semibold
-                    text-white hover:bg-blue-800">Verstuur</button>
+
+                        <button type="submit"
+                            class="rounded-lg border border-[#b1fbf7] px-5 py-2 font-semibold text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                            Verstuur
+                        </button>
                     </form>
-                    <p class="mt-4 text-sm text-gray-600">
+
+                    <p class="mt-4 text-sm text-gray-400">
                         Je gegevens worden alleen gebruikt om je bericht te beantwoorden.
                     </p>
                 </section>
 
             </div>
 
-
         </main>
 
         <aside class="col-span-1">
-            <section class="border-t border-black md:border-0">
+            <section class="border-t border-gray md:border-0">
 
-                <figure class="m-5">
-                    <img src="./images/Media/map.png" alt="Map placeholder"
-                        class="w-full h-48 object-cover border border-b-0 border-black">
+                <figure class="m-5 ">
+                    <div id="map" class="w-full h-48 border border-b-0 border-gray"></div>
 
-                    <figcaption class="text-sm border border-black">
+                    <figcaption class="text-sm border border-gray p-2">
                         Lorem ipsum dolor sit amet consectetur adipisicing elit.
                         Repellat inventore nostrum voluptate esse eum exercitationem.
                     </figcaption>
@@ -122,10 +130,24 @@
         </aside>
     </div>
 
-
-    <footer class=" mx-auto px-4 py-5 border-t border-black flex">
+    <footer class="mx-auto px-4 py-5 border-t border-gray flex">
         <p class="text-sm text-gray-600">&copy; 2026 Adam Arbi</p>
     </footer>
+
+    <script>
+        // Maak de kaart aan en stel de beginpositie in
+        const map = L.map('map').setView([51.2194, 4.4025], 13);
+
+        // Gebruik OpenStreetMap als kaartbron
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        }).addTo(map);
+
+        // Voeg een marker toe
+        L.marker([51.2194, 4.4025]).addTo(map)
+            .bindPopup('Antwerpen')
+            .openPopup();
+    </script>
 
 </body>
 
