@@ -4,15 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
 
 
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
+    <script defer src="js/kaart.js"></script>
 
     <title>Contact</title>
 </head>
@@ -51,6 +53,7 @@
                 </li>
             </ul>
         </nav>
+
     </header>
 
     <div class="sm:grid grid-cols-4">
@@ -68,11 +71,10 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3">
 
-                <section class="order-1 md:order-2 md:col-span-1 border-b md:border-b-0 border-r border-gray">
-                    <p class="p-5 pb-10">
-                        Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                        Repellat inventore nostrum voluptate esse eum exercitationem.
-                    </p>
+                <section class="order-1 md:order-2 md:col-span-1 border-b md:border-b-0 border-r border-gray p-5">
+
+                    <div id="kaart" class="rounded-lg overflow-hidden" style="height: 500px;"></div>
+
                 </section>
 
                 <section class="order-2 md:order-1 md:col-span-2 p-5 border-r border-gray">
@@ -114,7 +116,7 @@
             <section class="border-t border-gray md:border-0">
 
                 <figure class="m-5 ">
-                    <div id="map" class="w-full h-48 border border-b-0 border-gray"></div>
+
 
                     <figcaption class="text-sm border border-gray p-2">
                         Lorem ipsum dolor sit amet consectetur adipisicing elit.
@@ -134,20 +136,7 @@
         <p class="text-sm text-gray-600">&copy; 2026 Adam Arbi</p>
     </footer>
 
-    <script>
-        // Maak de kaart aan en stel de beginpositie in
-        const map = L.map('map').setView([51.2194, 4.4025], 13);
 
-        // Gebruik OpenStreetMap als kaartbron
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-        }).addTo(map);
-
-        // Voeg een marker toe
-        L.marker([51.2194, 4.4025]).addTo(map)
-            .bindPopup('Antwerpen')
-            .openPopup();
-    </script>
 
 </body>
 
