@@ -8,6 +8,10 @@
     <link rel="stylesheet" href="css/tailwind.css">
     <script src="./js/dark-mode.js" defer></script>
 
+    <link rel="icon" href="./images/Logo/image5.png" type="image/webp">
+    <meta name="description"
+        content="Ontdek mijn Home Server-project en leer meer over mijn ervaring met servers, Linux en zelfhosting.">
+
     <title>Mijn Home Server</title>
 </head>
 
@@ -17,9 +21,11 @@
     <header
         class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray-300 bg-gray-200 dark:bg-[#252525]">
 
-        <p class="text-xl font-bold">Adam Arbi</p>
+        <a href="index.html" class="text-xl font-bold">
+            Adam Arbi
+        </a>
 
-        <input type="checkbox" id="menu-knop" class="peer sr-only">
+        <input type="checkbox" id="menu-knop" class="peer sr-only" aria-label="Navigatiemenu openen">
 
         <label for="menu-knop"
             class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
@@ -102,8 +108,8 @@
             </ul>
         </nav>
 
-        <button id="modus-knop" type="button" class="rounded-lg border border-gray-300 px-3 py-2 dark:border-gray-600">
-
+        <button id="modus-knop" type="button" aria-label="Wissel tussen lichte en donkere modus"
+            class="hidden rounded-lg border border-gray-300 px-3 py-2 dark:border-gray-600 md:block">
         </button>
 
     </header>
@@ -322,7 +328,7 @@
                 </div>
 
                 <div class="w-full flex">
-                    <a href="project-3.html"
+                    <a href="project-project_3.html"
                         class="ml-auto m-5 px-4 py-2 rounded-md border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
                         Next project
                     </a>

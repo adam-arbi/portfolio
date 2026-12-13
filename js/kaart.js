@@ -7,7 +7,7 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 
 const logo = L.divIcon({
     className: "",
-    html: '<img src="./images/Logo/image7.jpg" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">',
+    html: '<img src="./images/Logo/image7.jpg" alt="logo locaion marker" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">',
     iconSize: [48, 48],
     iconAnchor: [24, 24],
     popupAnchor: [0, -26]

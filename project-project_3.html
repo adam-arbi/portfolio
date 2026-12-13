@@ -7,6 +7,9 @@
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
     <script src="./js/dark-mode.js" defer></script>
+    <link rel="icon" href="./images/Logo/image5.png" type="image/webp">
+    <meta name="description"
+        content="Bekijk Project 3 van Adam Arbi. Binnenkort vind je hier meer informatie over dit project.">
 
     <title>Project 3</title>
 </head>
@@ -17,15 +20,16 @@
     <header
         class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray-300 bg-gray-200 dark:bg-[#252525]">
 
-        <p class="text-xl font-bold">Adam Arbi</p>
+        <a href="index.html" class="text-xl font-bold">
+            Adam Arbi
+        </a>
 
-        <input type="checkbox" id="menu-knop" class="peer sr-only">
+        <input type="checkbox" id="menu-knop" class="peer sr-only" aria-label="Navigatiemenu openen">
 
         <label for="menu-knop"
             class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
             Menu
         </label>
-
 
         <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:mx-auto md:w-auto">
             <ul class="flex flex-col md:flex-row md:gap-2">
@@ -103,7 +107,8 @@
             </ul>
         </nav>
 
-        <button id="modus-knop" type="button" class="rounded-lg border border-gray-300 px-3 py-2 dark:border-gray-600">
+        <button id="modus-knop" type="button" aria-label="Wissel tussen lichte en donkere modus"
+            class="hidden rounded-lg border border-gray-400 px-3 py-2 peer-checked:block md:block">
         </button>
 
     </header>
