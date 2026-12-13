@@ -4,21 +4,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
+
+    <script src="./js/dark-mode.js" defer></script>
+
     <title>Portfolio</title>
 </head>
 
-<body class="min-h-screen bg-linear-to-bl from-[#19191d] via-[#121218] to-[#1A1A22]">
+<body
+    class="min-h-screen bg-gray-100 text-black dark:bg-linear-to-bl dark:from-[#19191d] dark:via-[#121218] dark:to-[#1A1A22] dark:text-white">
 
-    <header class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray bg-[#252525]">
+    <header
+        class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-gray-300 dark:border-black bg-gray-200 dark:bg-[#252525]">
 
         <p class="text-xl font-bold">Adam Arbi</p>
 
         <input type="checkbox" id="menu-knop" class="peer sr-only">
 
-        <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3
-        py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+        <label for="menu-knop"
+            class="cursor-pointer rounded-lg border dark:border-black px-3 py-2 peer-focus-visible:outline-2 md:hidden">
+            Menu
+        </label>
+
 
         <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:mx-auto md:w-auto">
             <ul class="flex flex-col md:flex-row md:gap-2">
@@ -30,18 +39,60 @@
                     </a>
                 </li>
 
-                <li>
+                <li class="relative group">
+
                     <a href="portfolio.html" aria-current="page"
                         class="block px-3 py-2 rounded-lg border border-transparent text-[#faaff5] font-semibold hover:border-[#faaff5]">
                         Portfolio
                     </a>
-                </li>
 
-                <li>
-                    <a href="project.html"
-                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">
-                        Projects
-                    </a>
+                    <ul
+                        class="hidden md:absolute md:left-0 md:top-full md:min-w-40 md:rounded-lg md:border md:border-gray-300 md:bg-gray-200 md:shadow-lg md:dark:border-gray-600 md:dark:bg-[#252525] md:group-hover:block md:group-focus-within:block">
+
+                        <li>
+                            <a href="project-cashyos.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                CachyOS Linux
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-server.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Home Server
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_3.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 3
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_4.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 4
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_5.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 5
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_6.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 6
+                            </a>
+                        </li>
+
+                    </ul>
+
                 </li>
 
                 <li>
@@ -53,211 +104,295 @@
 
             </ul>
         </nav>
+
+
+        <button id="modus-knop" type="button" class="rounded-lg border px-3 py-2">
+        </button>
+
     </header>
+
 
     <div class="grid grid-cols-1 sm:grid-cols-4">
 
         <main class="col-span-3">
 
-            <section class="border-b border-r border-gray">
+            <section class="border-b border-r dark:border-black dark:border-white">
 
                 <h1 class="p-10 font-bold text-2xl">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique
-                    aspernatur voluptatum reiciendis?
+                    Mijn projecten en ervaringen binnen de IT
                 </h1>
 
             </section>
 
+
             <div class="sm:grid grid-cols-2">
 
-                <section class="border-b border-r border-gray">
+
+
+
+                <section class="border-b border-r dark:border-black dark:border-white flex flex-col">
 
                     <figure class="px-3 pt-3">
 
-                        <img src="./images/Media/image2.png" alt="Profile picture"
-                            class="object-cover mx-auto mt-1 rounded-lg">
+                        <img src="./images/Media/cachyos.webp" alt="CachyOS Linux desktop"
+                            class="h-48 w-full object-cover mx-auto mt-1 rounded-lg">
 
                         <p class="text-sm mt-2">#1</p>
 
-                        <figcaption class="text-sm md:mt-3 my-2">
-                            Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                            Officiis, qui!
+                        <figcaption class="text-sm md:mt-3 my-2 min-h-32">
+                            Ik ben overgestapt van Windows naar CachyOS Linux. Ik was de vele updates en onnodige
+                            programma's van Windows beu. Met CachyOS heb ik meer controle over mijn besturingssysteem
+                            en kan ik mijn computer aanpassen aan mijn eigen wensen.
                         </figcaption>
 
                     </figure>
 
-                    <ul class="ml-3 flex flex-wrap gap-3">
-                        <li class="bg-orange-200 text-orange-400 px-2 py-1 rounded-sm">Tag-1</li>
-                        <li class="bg-blue-100 text-blue-400 px-2 py-1 rounded-sm">Tag-2</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
+                    <ul class="ml-3 flex flex-wrap gap-3 mb-3">
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            Linux
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            CachyOS
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            Arch Linux
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            Desktop
+                        </li>
+
                     </ul>
 
-                    <div class="w-full flex">
-                        <a href="project-1.html"
-                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                    <div class="w-full flex mt-auto">
+
+                        <a href="project-cashyos.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
                             Lees meer
                         </a>
+
                     </div>
 
                 </section>
 
-                <section class="border-b border-r border-gray">
+
+
+                <section class="border-b border-r dark:border-black dark:border-white flex flex-col">
 
                     <figure class="px-3 pt-3">
 
-                        <img src="./images/Media/image2.png" alt="Profile picture"
-                            class="object-cover mx-auto mt-1 rounded-lg">
+                        <img src="./images/Media/server.webp" alt="Mijn eigen home server"
+                            class="h-48 w-full object-cover mx-auto mt-1 rounded-lg">
 
                         <p class="text-sm mt-2">#2</p>
 
-                        <figcaption class="text-sm md:mt-3 my-2">
-                            Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                            Officiis, qui!
+                        <figcaption class="text-sm md:mt-3 my-2 min-h-32">
+                            Ik heb een oude pc een nieuw leven gegeven als mijn eigen home server. De server heeft
+                            8 GB RAM, meerdere harde schijven en USB-schijven. Met vier ethernetadapters kan ik ook
+                            netwerkverbindingen voorzien voor andere apparaten. Ik host zelf verschillende diensten,
+                            zoals Jellyfin, Navidrome en een Minecraft-server.
                         </figcaption>
 
                     </figure>
 
-                    <ul class="ml-3 flex flex-wrap gap-3">
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
+                    <ul class="ml-3 flex flex-wrap gap-3 mb-3">
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            Server
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            Networking
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            Self-hosting
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            Linux
+                        </li>
+
                     </ul>
 
-                    <div class="w-full flex">
-                        <a href="project-2.html"
-                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                    <div class="w-full flex mt-auto">
+
+                        <a href="project-server.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
                             Lees meer
                         </a>
+
                     </div>
 
                 </section>
 
-                <section class="border-b border-r border-gray">
+
+
+
+                <section class="border-b border-r dark:border-black dark:border-white flex flex-col">
 
                     <figure class="px-3 pt-3">
 
-                        <img src="./images/Media/image2.png" alt="Profile picture"
-                            class="object-cover mx-auto mt-1 rounded-lg">
+                        <img src="./images/Media/placeholder.png" alt="Project 3"
+                            class="h-48 w-full object-cover mx-auto mt-1 rounded-lg">
 
                         <p class="text-sm mt-2">#3</p>
 
-                        <figcaption class="text-sm md:mt-3 my-2">
-                            Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                            Officiis, qui!
+                        <figcaption class="text-sm md:mt-3 my-2 min-h-32">
+                            Dit project wordt nog verder uitgewerkt. Hier komt later een beschrijving van het project,
+                            de gebruikte technologieën en wat ik tijdens het werken eraan heb geleerd.
                         </figcaption>
 
                     </figure>
 
-                    <ul class="ml-3 flex flex-wrap gap-3">
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
+                    <ul class="ml-3 flex flex-wrap gap-3 mb-3">
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            In ontwikkeling
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            IT
+                        </li>
+
                     </ul>
 
-                    <div class="w-full flex">
-                        <a href="project-3.html"
-                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                    <div class="w-full flex mt-auto">
+
+                        <a href="project-project_3.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
                             Lees meer
                         </a>
+
                     </div>
 
                 </section>
 
-                <section class="border-b border-r border-gray">
+
+
+
+                <section class="border-b border-r dark:border-black dark:border-white flex flex-col">
 
                     <figure class="px-3 pt-3">
 
-                        <img src="./images/Media/image2.png" alt="Profile picture"
-                            class="object-cover mx-auto mt-1 rounded-lg">
+                        <img src="./images/Media/placeholder.png" alt="Project 4"
+                            class="h-48 w-full object-cover mx-auto mt-1 rounded-lg">
 
                         <p class="text-sm mt-2">#4</p>
 
-                        <figcaption class="text-sm md:mt-3 my-2">
-                            Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                            Officiis, qui!
+                        <figcaption class="text-sm md:mt-3 my-2 min-h-32">
+                            Dit project wordt nog verder uitgewerkt. De pagina zal uitleg geven over het doel van
+                            het project, de stappen die ik heb gevolgd en de resultaten.
                         </figcaption>
 
                     </figure>
 
-                    <ul class="ml-3 flex flex-wrap gap-3">
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
+                    <ul class="ml-3 flex flex-wrap gap-3 mb-3">
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            In ontwikkeling
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            IT
+                        </li>
+
                     </ul>
 
-                    <div class="w-full flex">
-                        <a href="project-4.html"
-                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                    <div class="w-full flex mt-auto">
+
+                        <a href="project-project_4.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
                             Lees meer
                         </a>
+
                     </div>
 
                 </section>
 
-                <section class="border-b border-r border-gray md:border-b-0">
+
+
+
+                <section class="border-b border-r dark:border-black dark:border-white flex flex-col">
 
                     <figure class="px-3 pt-3">
 
-                        <img src="./images/Media/image2.png" alt="Profile picture"
-                            class="object-cover mx-auto mt-1 rounded-lg">
+                        <img src="./images/Media/placeholder.png" alt="Project 5"
+                            class="h-48 w-full object-cover mx-auto mt-1 rounded-lg">
 
                         <p class="text-sm mt-2">#5</p>
 
-                        <figcaption class="text-sm md:mt-3 my-2">
-                            Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                            Officiis, qui!
+                        <figcaption class="text-sm md:mt-3 my-2 min-h-32">
+                            Dit project wordt nog verder uitgewerkt. Zodra het project klaar is, voeg ik hier meer
+                            informatie toe over mijn aanpak en de kennis die ik ermee heb opgedaan.
                         </figcaption>
 
                     </figure>
 
-                    <ul class="ml-3 flex flex-wrap gap-3">
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
+                    <ul class="ml-3 flex flex-wrap gap-3 mb-3">
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            In ontwikkeling
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            IT
+                        </li>
+
                     </ul>
 
-                    <div class="w-full flex">
-                        <a href="project-5.html"
-                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                    <div class="w-full flex mt-auto">
+
+                        <a href="project-project_5.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
                             Lees meer
                         </a>
+
                     </div>
 
                 </section>
 
-                <section class="border-r border-gray">
+
+
+
+                <section class="border-r dark:border-black dark:border-white flex flex-col">
 
                     <figure class="px-3 pt-3">
 
-                        <img src="./images/Media/image2.png" alt="Profile picture"
-                            class="object-cover mx-auto mt-1 rounded-lg">
+                        <img src="./images/Media/placeholder.png" alt="Project 6"
+                            class="h-48 w-full object-cover mx-auto mt-1 rounded-lg">
 
                         <p class="text-sm mt-2">#6</p>
 
-                        <figcaption class="text-sm md:mt-3 my-2">
-                            Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                            Officiis, qui!
+                        <figcaption class="text-sm md:mt-3 my-2 min-h-32">
+                            Dit project wordt nog verder uitgewerkt. Hier zal ik later het project en de belangrijkste
+                            onderdelen ervan voorstellen.
                         </figcaption>
 
                     </figure>
 
-                    <ul class="ml-3 flex flex-wrap gap-3">
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-1</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-2</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-3</li>
-                        <li class="bg-blue-100 px-2 py-1 rounded-sm">Tag-4</li>
+                    <ul class="ml-3 flex flex-wrap gap-3 mb-3">
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            In ontwikkeling
+                        </li>
+
+                        <li class="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-2 py-1 rounded-sm">
+                            IT
+                        </li>
+
                     </ul>
 
-                    <div class="w-full flex">
-                        <a href="project-6.html"
-                            class="ml-auto m-3 px-4 py-2 rounded-md border border-[#b1fbf7] text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                    <div class="w-full flex mt-auto">
+
+                        <a href="project-project_6.html"
+                            class="ml-auto m-3 px-4 py-2 rounded-md border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
                             Lees meer
                         </a>
+
                     </div>
 
                 </section>
@@ -266,56 +401,79 @@
 
         </main>
 
+
         <aside class="col-span-1">
 
-            <section class="border-t sm:border-0">
+            <section class="border-t dark:border-black dark:border-white sm:border-0">
 
                 <div class="m-5 grid grid-cols-2">
 
-                    <div class="py-7 border border-gray col-span-1 text-center font-bold text-5xl border-r-0">
-                        01
+                    <div
+                        class="py-7 border dark:border-black dark:border-white col-span-1 text-center font-bold text-5xl border-r-0">
+                        02
                     </div>
 
-                    <div class="py-7 border border-gray col-span-1 text-center font-bold text-5xl">
+                    <div
+                        class="py-7 border dark:border-black dark:border-white col-span-1 text-center font-bold text-5xl">
                         06
                     </div>
 
                 </div>
 
-                <nav class="m-5 border-t border-b border-gray">
-                    <ul class="divide-y divide-gray">
+
+                <nav class="m-5 border-t border-b dark:border-black dark:border-white">
+
+                    <ul class="divide-y divide-gray-300 dark:divide-gray-700">
 
                         <li class="p-3 flex items-center justify-between">
                             <span>#1</span>
-                            <a href="project-1.html" class="mx-auto hover:text-[#b1fbf7]">Project 1</a>
+                            <a href="project-cashyos.html"
+                                class="mx-auto hover:text-teal-700 dark:hover:text-[#b1fbf7]">
+                                CachyOS Linux
+                            </a>
                         </li>
 
                         <li class="p-3 flex items-center justify-between">
                             <span>#2</span>
-                            <a href="project-2.html" class="mx-auto hover:text-[#b1fbf7]">Project 2</a>
+                            <a href="project-server.html" class="mx-auto hover:text-teal-700 dark:hover:text-[#b1fbf7]">
+                                Home Server
+                            </a>
                         </li>
 
                         <li class="p-3 flex items-center justify-between">
                             <span>#3</span>
-                            <a href="project-3.html" class="mx-auto hover:text-[#b1fbf7]">Project 3</a>
+                            <a href="project-project_3.html"
+                                class="mx-auto hover:text-teal-700 dark:hover:text-[#b1fbf7]">
+                                Project 3
+                            </a>
                         </li>
 
                         <li class="p-3 flex items-center justify-between">
                             <span>#4</span>
-                            <a href="project-4.html" class="mx-auto hover:text-[#b1fbf7]">Project 4</a>
+                            <a href="project-project_4.html"
+                                class="mx-auto hover:text-teal-700 dark:hover:text-[#b1fbf7]">
+                                Project 4
+                            </a>
                         </li>
 
                         <li class="p-3 flex items-center justify-between">
                             <span>#5</span>
-                            <a href="project-5.html" class="mx-auto hover:text-[#b1fbf7]">Project 5</a>
+                            <a href="project-project_5.html"
+                                class="mx-auto hover:text-teal-700 dark:hover:text-[#b1fbf7]">
+                                Project 5
+                            </a>
                         </li>
 
                         <li class="p-3 flex items-center justify-between">
                             <span>#6</span>
-                            <a href="project-6.html" class="mx-auto hover:text-[#b1fbf7]">Project 6</a>
+                            <a href="project-project_6.html"
+                                class="mx-auto hover:text-teal-700 dark:hover:text-[#b1fbf7]">
+                                Project 6
+                            </a>
                         </li>
 
                     </ul>
+
                 </nav>
 
             </section>
@@ -324,8 +482,13 @@
 
     </div>
 
-    <footer class="mx-auto px-4 py-5 border-t border-gray flex">
-        <p class="text-sm text-gray-600">© 2026 Adam Arbi</p>
+
+    <footer class="mx-auto px-4 py-5 border-t border-black dark:border-white flex">
+
+        <p class="text-sm text-gray-600 dark:text-gray-400 dark:border-white flex">
+            &copy; 2026 Adam Arbi
+        </p>
+
     </footer>
 
 </body>

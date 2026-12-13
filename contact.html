@@ -8,134 +8,264 @@
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
 
-
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
+    <script src="./js/dark-mode.js" defer></script>
     <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-
-
     <script defer src="js/kaart.js"></script>
 
     <title>Contact</title>
 </head>
 
-<body class="min-h-screen bg-linear-to-bl from-[#19191d] via-[#121218] to-[#1A1A22] text-gray-200">
+<body
+    class="min-h-screen bg-gray-100 text-black dark:bg-linear-to-bl dark:from-[#19191d] dark:via-[#121218] dark:to-[#1A1A22] dark:text-white">
 
-    <header class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray bg-[#252525]">
+
+    <header
+        class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray-300 bg-gray-200 dark:bg-[#252525]">
 
         <p class="text-xl font-bold">Adam Arbi</p>
 
         <input type="checkbox" id="menu-knop" class="peer sr-only">
 
         <label for="menu-knop"
-            class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+            class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
+            Menu
+        </label>
 
         <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:mx-auto md:w-auto">
             <ul class="flex flex-col md:flex-row md:gap-2">
+
                 <li>
                     <a href="index.html"
-                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">Home</a>
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">
+                        Home
+                    </a>
                 </li>
 
-                <li>
+                <li class="relative group">
+
                     <a href="portfolio.html"
-                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">Portfolio</a>
-                </li>
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">
+                        Portfolio
+                    </a>
 
-                <li>
-                    <a href="project.html"
-                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">Project</a>
+                    <ul
+                        class="hidden md:absolute md:left-0 md:top-full md:min-w-40 md:rounded-lg md:border md:border-gray-300 md:bg-gray-200 md:shadow-lg md:dark:border-gray-600 md:dark:bg-[#252525] md:group-hover:block md:group-focus-within:block">
+
+                        <li>
+                            <a href="project-cashyos.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                CachyOS Linux
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-server.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Home Server
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_3.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 3
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_4.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 4
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_5.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 5
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_6.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 6
+                            </a>
+                        </li>
+
+                    </ul>
+
                 </li>
 
                 <li>
                     <a href="contact.html" aria-current="page"
-                        class="block px-3 py-2 rounded-lg border border-[#faaff5] text-[#faaff5] font-semibold">Contact</a>
+                        class="block px-3 py-2 rounded-lg border border-transparent text-[#faaff5] font-semibold hover:border-[#faaff5]">
+                        Contact
+                    </a>
                 </li>
+
             </ul>
         </nav>
 
+        <button id="modus-knop" type="button" class="rounded-lg border px-3 py-2">
+
+        </button>
+
     </header>
 
+
+
     <div class="sm:grid grid-cols-4">
+
         <main class="col-span-3">
 
             <section class="border-b border-r border-gray">
 
-                <h1 class="p-10 font-bold text-2xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique
-                    aspernatur voluptatum reiciendis?</h1>
+                <h1 class="p-10 font-bold text-3xl">
+                    Contacteer mij.<br>
+                    Let's get in touch.
+                </h1>
+
+                <p class="px-10 pb-10 text-gray-600 dark:text-gray-400">
+                    Heb je een vraag, wil je meer weten over mijn projecten
+                    of gewoon even kennismaken? Stuur mij gerust een bericht.
+                </p>
 
             </section>
 
+
             <div class="hidden md:block border-r border-gray p-5">
             </div>
+
 
             <div class="grid grid-cols-1 md:grid-cols-3">
 
                 <section class="order-1 md:order-2 md:col-span-1 border-b md:border-b-0 border-r border-gray p-5">
 
-                    <div id="kaart" class="rounded-lg overflow-hidden" style="height: 500px;"></div>
+                    <div id="kaart" class="rounded-lg overflow-hidden border border-gray-300 dark:border-gray-700"
+                        style="height: 500px;">
+                    </div>
 
                 </section>
 
+
                 <section class="order-2 md:order-1 md:col-span-2 p-5 border-r border-gray">
+
+                    <h2 class="text-xl font-bold mb-5">Stuur een bericht</h2>
+
                     <form name="contact" method="POST" data-netlify="true" class="space-y-4">
+
                         <div>
                             <label for="naam" class="block font-medium">Naam</label>
+
                             <input type="text" id="naam" name="naam" autocomplete="name" required
-                                class="mt-1 w-full rounded-lg border border-[#3b3b46] bg-[#252525] text-gray-200 px-3 py-2">
+                                class="mt-1 w-full rounded-lg border border-gray-300 bg-white text-black px-3 py-2 dark:border-[#3b3b46] dark:bg-[#252525] dark:text-gray-200">
                         </div>
+
 
                         <div>
                             <label for="mail" class="block font-medium">E-mail</label>
+
                             <input type="email" id="mail" name="email" autocomplete="email" required
-                                class="mt-1 w-full rounded-lg border border-[#3b3b46] bg-[#252525] text-gray-200 px-3 py-2">
+                                class="mt-1 w-full rounded-lg border border-gray-300 bg-white text-black px-3 py-2 dark:border-[#3b3b46] dark:bg-[#252525] dark:text-gray-200">
                         </div>
+
 
                         <div>
                             <label for="bericht" class="block font-medium">Je bericht</label>
+
                             <textarea id="bericht" name="bericht" rows="5" required
-                                class="mt-1 w-full rounded-lg border border-[#3b3b46] bg-[#252525] text-gray-200 px-3 py-2"></textarea>
+                                class="mt-1 w-full rounded-lg border border-gray-300 bg-white text-black px-3 py-2 dark:border-[#3b3b46] dark:bg-[#252525] dark:text-gray-200"></textarea>
                         </div>
 
+
                         <button type="submit"
-                            class="rounded-lg border border-[#b1fbf7] px-5 py-2 font-semibold text-[#b1fbf7] hover:bg-[#b1fbf7] hover:text-black">
+                            class="rounded-lg border border-teal-700 px-5 py-2 font-semibold text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
                             Verstuur
                         </button>
+
                     </form>
 
-                    <p class="mt-4 text-sm text-gray-400">
+
+                    <p class="mt-4 text-sm text-gray-600 dark:text-gray-400">
                         Je gegevens worden alleen gebruikt om je bericht te beantwoorden.
                     </p>
+
                 </section>
 
             </div>
 
         </main>
 
+
         <aside class="col-span-1">
-            <section class="border-t border-gray md:border-0">
 
-                <figure class="m-5 ">
+            <section class="border-t border-gray sm:border-0 p-5">
+
+                <div class="mb-6">
+
+                    <h2 class="text-xl font-bold mb-3">
+                        Over deze pagina
+                    </h2>
+
+                    <p class="text-sm text-gray-600 dark:text-gray-400">
+                        Via deze pagina kan je contact met mij opnemen
+                        voor vragen, opmerkingen of informatie over mijn werk.
+                    </p>
+
+                </div>
 
 
-                    <figcaption class="text-sm border border-gray p-2">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Repellat inventore nostrum voluptate esse eum exercitationem.
-                    </figcaption>
+                <div class="border-t border-gray-300 dark:border-gray-600 pt-5 mb-6">
 
-                    <p class="my-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum tempora magnam,
-                        quibusdam tenetur soluta nulla.</p>
+                    <h3 class="font-bold mb-3">
+                        Mijn interesses
+                    </h3>
 
-                </figure>
+                    <ul class="space-y-3 text-sm">
+
+                        <li>Serverbeheer</li>
+
+                        <li>Netwerken</li>
+
+                        <li>Linux en Windows Server</li>
+
+                        <li>Homelabs en self-hosting</li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="border-t border-gray-300 dark:border-gray-600 pt-5">
+
+                    <h3 class="font-bold mb-3">
+                        Locatie
+                    </h3>
+
+                    <p class="text-sm text-gray-600 dark:text-gray-400">
+                        Ik studeer aan AP Hogeschool en ben gevestigd
+                        in Antwerpen, België.
+                    </p>
+
+                </div>
 
             </section>
+
         </aside>
+
     </div>
 
-    <footer class="mx-auto px-4 py-5 border-t border-gray flex">
-        <p class="text-sm text-gray-600">&copy; 2026 Adam Arbi</p>
-    </footer>
 
+    <footer class="mx-auto px-4 py-5 border-t border-gray flex">
+
+        <p class="text-sm text-gray-600 dark:text-gray-400">
+            &copy; 2026 Adam Arbi
+        </p>
+
+    </footer>
 
 
 </body>

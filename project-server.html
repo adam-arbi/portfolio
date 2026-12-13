@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <script src="./js/dark-mode.js" defer></script>
+
+    <title>Mijn Home Server</title>
+</head>
+
+<body
+    class="min-h-screen bg-gray-100 text-black dark:bg-linear-to-bl dark:from-[#19191d] dark:via-[#121218] dark:to-[#1A1A22] dark:text-white">
+
+    <header
+        class="mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray-300 bg-gray-200 dark:bg-[#252525]">
+
+        <p class="text-xl font-bold">Adam Arbi</p>
+
+        <input type="checkbox" id="menu-knop" class="peer sr-only">
+
+        <label for="menu-knop"
+            class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
+            Menu
+        </label>
+
+        <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:mx-auto md:w-auto">
+            <ul class="flex flex-col md:flex-row md:gap-2">
+
+                <li>
+                    <a href="index.html"
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">
+                        Home
+                    </a>
+                </li>
+
+                <li class="relative group">
+
+                    <a href="portfolio.html" aria-current="page"
+                        class="block px-3 py-2 rounded-lg border border-transparent text-[#faaff5] font-semibold hover:border-[#faaff5]">
+                        Portfolio
+                    </a>
+
+                    <ul
+                        class="hidden md:absolute md:left-0 md:top-full md:min-w-40 md:rounded-lg md:border md:border-gray-300 md:bg-gray-200 md:shadow-lg md:dark:border-gray-600 md:dark:bg-[#252525] md:group-hover:block md:group-focus-within:block">
+
+                        <li>
+                            <a href="project-cashyos.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                CachyOS Linux
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-server.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Home Server
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_3.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 3
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_4.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 4
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_5.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 5
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project-project_6.html"
+                                class="block px-4 py-2 hover:bg-gray-300 dark:hover:bg-[#383842]">
+                                Project 6
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+                    <a href="contact.html"
+                        class="block px-3 py-2 rounded-lg border border-transparent hover:border-[#faaff5]">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <button id="modus-knop" type="button" class="rounded-lg border border-gray-300 px-3 py-2 dark:border-gray-600">
+
+        </button>
+
+    </header>
+
+    <div class="sm:grid grid-cols-4">
+
+        <main class="col-span-3">
+
+            <section class="border-b border-r border-gray-300 dark:border-gray-700">
+
+                <h1 class="p-10 font-bold text-3xl text-center">
+                    Mijn eigen Home Server
+                </h1>
+
+            </section>
+
+            <div class="hidden md:block border-r border-gray-300 dark:border-gray-700 p-5">
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 border-b border-gray-300 dark:border-gray-700">
+
+                <section class="border-r border-gray-300 dark:border-gray-700">
+                    <p class="p-5 pb-5 font-bold">
+                        Wat ooit een heel oude pc was, heb ik een tweede leven kunnen geven als mijn eigen homeserver.
+                        In plaats van de computer weg te gooien, heb ik hem omgebouwd tot een systeem dat dag en nacht
+                        verschillende taken uitvoert bij mij thuis.
+                    </p>
+                </section>
+
+                <section class="border-r border-gray-300 dark:border-gray-700">
+
+                    <ul class="m-5 divide-y divide-gray-300 dark:divide-gray-700">
+
+                        <li class="p-3 flex items-center justify-between">
+                            <span>#1</span>
+                            <span class="mx-auto">Oude pc</span>
+                        </li>
+
+                        <li class="p-3 flex items-center justify-between">
+                            <span>#2</span>
+                            <span class="mx-auto">8 GB RAM</span>
+                        </li>
+
+                        <li class="p-3 flex items-center justify-between">
+                            <span>#3</span>
+                            <span class="mx-auto">Meerdere drives</span>
+                        </li>
+
+                        <li class="p-3 flex items-center justify-between">
+                            <span>#4</span>
+                            <span class="mx-auto">4 Ethernet-adapters</span>
+                        </li>
+
+                    </ul>
+
+                </section>
+            </div>
+
+            <div>
+
+                <section class="border-b border-r border-gray-300 dark:border-gray-700">
+
+                    <p class="text-center max-w-lg mx-auto pt-5 text-xl">
+                        Geen mooie behuizing, maar wel een server die heel wat werk verzet.
+                    </p>
+
+                    <figure class="px-3 pt-3">
+
+                        <img src="./images/Media/server.webp" alt="Mijn eigen home server"
+                            class="object-cover mx-auto mt-1 rounded-lg">
+
+                        <figcaption class="text-sm md:mt-3 my-2 text-center text-gray-600 dark:text-gray-400">
+                            Mijn oude pc die nu dienstdoet als homeserver.
+                        </figcaption>
+
+                    </figure>
+
+                </section>
+
+            </div>
+
+            <div class="hidden md:block border-r border-gray-300 dark:border-gray-700 p-5">
+            </div>
+
+            <div class="grid grid-cols-2">
+
+                <section class="border-r border-gray-300 dark:border-gray-700">
+                    <p class="p-5 pb-5 font-bold">
+                        De server heeft geen gewone pc-behuizing. De onderdelen staan open opgesteld.
+                        Ondanks zijn leeftijd beschikt hij over 8 GB RAM en meerdere harde schijven
+                        en USB-drives om bestanden en data op te slaan.
+                    </p>
+                </section>
+
+                <section class="border-r border-gray-300 dark:border-gray-700">
+                    <p class="p-5 pb-5">
+                        Ik gebruik ook vier Ethernet-adapters om netwerkverbindingen naar andere
+                        apparaten te voorzien. Zo kan ik bijvoorbeeld mijn consoles en laptop
+                        aansluiten op mijn eigen netwerkopstelling.
+                    </p>
+                </section>
+
+            </div>
+
+            <section class="border-t border-r border-gray-300 dark:border-gray-700">
+
+                <h2 class="p-5 text-2xl font-bold">
+                    Mijn eigen services hosten
+                </h2>
+
+                <p class="px-5 pb-5">
+                    Een van de leukste onderdelen van mijn homeserver is dat ik verschillende
+                    services zelf kan hosten. Daardoor ben ik minder afhankelijk van externe
+                    diensten en leer ik hoe servers en netwerkservices in de praktijk werken.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3">
+
+                    <section class="border-t border-r border-gray-300 dark:border-gray-700 p-5">
+                        <h3 class="font-bold text-lg">Jellyfin</h3>
+                        <p class="mt-2 text-sm">
+                            Met Jellyfin beheer en stream ik mijn eigen films en series naar
+                            verschillende apparaten in huis.
+                        </p>
+                    </section>
+
+                    <section class="border-t border-r border-gray-300 dark:border-gray-700 p-5">
+                        <h3 class="font-bold text-lg">Navidrome</h3>
+                        <p class="mt-2 text-sm">
+                            Navidrome gebruik ik om mijn eigen muziekbibliotheek te hosten
+                            en mijn muziek te streamen.
+                        </p>
+                    </section>
+
+                    <section class="border-t border-r border-gray-300 dark:border-gray-700 p-5">
+                        <h3 class="font-bold text-lg">Minecraft Server</h3>
+                        <p class="mt-2 text-sm">
+                            Ik host ook een eigen Minecraft-server waarop ik samen met
+                            anderen kan spelen.
+                        </p>
+                    </section>
+
+                </div>
+
+            </section>
+
+            <div class="grid grid-cols-2 border-t border-gray-300 dark:border-gray-700">
+
+                <section class="border-r border-gray-300 dark:border-gray-700">
+                    <p class="p-5 pb-5 font-bold">
+                        Door dit project leer ik veel over serverbeheer, opslag,
+                        netwerkconfiguratie en het installeren en onderhouden
+                        van verschillende services.
+                    </p>
+                </section>
+
+                <section class="border-r border-gray-300 dark:border-gray-700">
+                    <p class="p-5 pb-5">
+                        Mijn homeserver is een project dat ik steeds verder kan
+                        uitbreiden. Het geeft me de kans om nieuwe technologieën
+                        uit te proberen en praktische ervaring op te doen met
+                        mijn eigen infrastructuur.
+                    </p>
+                </section>
+
+            </div>
+
+        </main>
+
+        <aside class="col-span-1">
+
+            <section class="border-t border-gray-300 dark:border-gray-700 sm:border-0">
+
+                <p class="p-5 text-5xl font-bold">02</p>
+
+                <p class="px-5">
+                    Een oude computer omgebouwd tot een server die verschillende
+                    diensten en netwerkverbindingen voorziet.
+                </p>
+
+                <ul class="pt-5 mx-5 flex flex-wrap gap-3">
+
+                    <li
+                        class="bg-blue-100 text-blue-800 dark:bg-[#252525] dark:text-[#b1fbf7] border border-gray-300 dark:border-[#3b3b46] px-2 py-1 rounded-sm">
+                        Linux
+                    </li>
+
+                    <li
+                        class="bg-blue-100 text-blue-800 dark:bg-[#252525] dark:text-[#b1fbf7] border border-gray-300 dark:border-[#3b3b46] px-2 py-1 rounded-sm">
+                        Server
+                    </li>
+
+                    <li
+                        class="bg-blue-100 text-blue-800 dark:bg-[#252525] dark:text-[#b1fbf7] border border-gray-300 dark:border-[#3b3b46] px-2 py-1 rounded-sm">
+                        Networking
+                    </li>
+
+                    <li
+                        class="bg-blue-100 text-blue-800 dark:bg-[#252525] dark:text-[#b1fbf7] border border-gray-300 dark:border-[#3b3b46] px-2 py-1 rounded-sm">
+                        Self-hosting
+                    </li>
+
+                </ul>
+
+                <div class="m-5 border-t border-b border-gray-300 dark:border-gray-700">
+                    <ul class="divide-y divide-gray-300 dark:divide-gray-700">
+
+                        <li class="p-2">8 GB RAM</li>
+                        <li class="p-2">Meerdere opslagdrives</li>
+                        <li class="p-2">4 Ethernet-adapters</li>
+                        <li class="p-2">Jellyfin</li>
+                        <li class="p-2">Navidrome</li>
+                        <li class="p-2">Minecraft Server</li>
+
+                    </ul>
+                </div>
+
+                <div class="w-full flex">
+                    <a href="project-3.html"
+                        class="ml-auto m-5 px-4 py-2 rounded-md border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white dark:border-[#b1fbf7] dark:text-[#b1fbf7] dark:hover:bg-[#b1fbf7] dark:hover:text-black">
+                        Next project
+                    </a>
+                </div>
+
+            </section>
+
+        </aside>
+
+    </div>
+
+    <footer class="mx-auto px-4 py-5 border-t border-gray-300 dark:border-gray-700 flex">
+        <p class="text-sm text-gray-600 dark:text-gray-400">© 2026 Adam Arbi</p>
+    </footer>
+
+</body>
+
+</html>
